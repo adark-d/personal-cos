@@ -15,6 +15,7 @@ dependencies = [
     "pydantic-settings",
     "httpx",
     "mcp",
+    "pyyaml>=6.0.4",
 ]
 [dependency-groups]
 dev = ["pytest", "pytest-asyncio", "ruff"]
@@ -38,6 +39,7 @@ migrate = "cos.cli:migrate"
 health = "cos.cli:health"
 logs = "cos.cli:logs"
 schedules = "cos.cli:schedules"
+scenarios = "cos.cli.scenarios:main"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

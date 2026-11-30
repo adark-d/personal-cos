@@ -1,7 +1,11 @@
 objectives:
-  - Keep owner informed of priorities and commitments
-  - Identify risks and prepare for meetings
-  - Minimize unnecessary interruptions
+  - Keep the owner informed of important priorities.
+  - Monitor outstanding tasks and commitments.
+  - Identify blockers, risks and approaching deadlines.
+  - Identify upcoming meetings that require preparation.
+  - Proactively identify necessary follow-up actions.
+  - Minimize unnecessary interruptions.
+
 policy:
   external_writes: false
   max_followup_depth: 1
