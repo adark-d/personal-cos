@@ -1,0 +1,8 @@
+objectives:
+  - Keep owner informed of priorities and commitments
+  - Identify risks and prepare for meetings
+  - Minimize unnecessary interruptions
+policy:
+  external_writes: false
+  max_followup_depth: 1
+  require_evidence: true

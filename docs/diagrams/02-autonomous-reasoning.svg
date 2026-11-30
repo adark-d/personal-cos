@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="530" viewBox="0 0 800 530" font-family="Arial, sans-serif"><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7" fill="#64748b"/></marker></defs><rect width="800" height="530" rx="12" fill="#f8fafc"/>
+<text x="24" y="30" font-size="21" fill="#0f172a" font-weight="700" text-anchor="start">Autonomous intelligence</text>
+<text x="24" y="49" font-size="11" fill="#64748b" font-weight="400" text-anchor="start">AGENT REASONING &amp; FEEDBACK / 02</text>
+<rect x="165" y="75" width="430" height="400" rx="26" fill="#f0fdfa" stroke="#99f6e4" stroke-dasharray="6 4"/>
+<circle cx="380" cy="275" r="137" fill="none" stroke="#99f6e4" stroke-width="25" opacity=".35"/><circle cx="380" cy="275" r="78" fill="#115e59"/>
+<text x="380" y="265" font-size="17" fill="white" font-weight="700" text-anchor="middle">✦ Agno COS</text>
+<text x="380" y="288" font-size="11" fill="#ccfbf1" font-weight="400" text-anchor="middle">Goals &amp; responsibilities</text>
+<text x="380" y="306" font-size="10" fill="#ccfbf1" font-weight="400" text-anchor="middle">LLM + tools</text>
+<rect x="317" y="109" width="126" height="52" rx="8" fill="white" stroke="#5eead4"/>
+<text x="380" y="131" font-size="13" fill="#115e59" font-weight="700" text-anchor="middle">01 Observe</text>
+<text x="380" y="147" font-size="9" fill="#334155" font-weight="400" text-anchor="middle">Gather new signals</text>
+<rect x="455" y="179" width="126" height="52" rx="8" fill="white" stroke="#5eead4"/>
+<text x="518" y="201" font-size="13" fill="#115e59" font-weight="700" text-anchor="middle">02 Understand</text>
+<text x="518" y="217" font-size="9" fill="#334155" font-weight="400" text-anchor="middle">Interpret context</text>
+<rect x="455" y="319" width="126" height="52" rx="8" fill="white" stroke="#5eead4"/>
+<text x="518" y="341" font-size="13" fill="#115e59" font-weight="700" text-anchor="middle">03 Decide</text>
+<text x="518" y="357" font-size="9" fill="#334155" font-weight="400" text-anchor="middle">Identify useful work</text>
+<rect x="317" y="389" width="126" height="52" rx="8" fill="white" stroke="#5eead4"/>
+<text x="380" y="411" font-size="13" fill="#115e59" font-weight="700" text-anchor="middle">04 Prioritise</text>
+<text x="380" y="427" font-size="9" fill="#334155" font-weight="400" text-anchor="middle">Urgency and impact</text>
+<rect x="179" y="319" width="126" height="52" rx="8" fill="white" stroke="#5eead4"/>
+<text x="242" y="341" font-size="13" fill="#115e59" font-weight="700" text-anchor="middle">05 Act</text>
+<text x="242" y="357" font-size="9" fill="#334155" font-weight="400" text-anchor="middle">Execute or schedule</text>
+<rect x="179" y="179" width="126" height="52" rx="8" fill="white" stroke="#5eead4"/>
+<text x="242" y="201" font-size="13" fill="#115e59" font-weight="700" text-anchor="middle">06 Reflect</text>
+<text x="242" y="217" font-size="9" fill="#334155" font-weight="400" text-anchor="middle">Record outcomes</text>
+<path d="M443 135 Q500 135 518 178" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M518 232 V318" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M518 372 Q500 415 445 415" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M317 415 Q260 415 242 372" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M242 318 V232" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M242 178 Q260 135 315 135" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="15" y="103" width="135" height="125" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="27" y="124" font-size="12" fill="#1d4ed8" font-weight="700" text-anchor="start">Incoming signals</text>
+<text x="27" y="142" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Calendar changes</text>
+<text x="27" y="158" font-size="10" fill="#334155" font-weight="400" text-anchor="start">New emails</text>
+<text x="27" y="174" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Project activity</text>
+<text x="27" y="190" font-size="10" fill="#334155" font-weight="400" text-anchor="start">User requests</text>
+<text x="27" y="206" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Webhook events</text>
+<rect x="15" y="288" width="135" height="126" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+<text x="27" y="309" font-size="12" fill="#be123c" font-weight="700" text-anchor="start">Policy gate</text>
+<text x="27" y="327" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Validate evidence</text>
+<text x="27" y="343" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Check permissions</text>
+<text x="27" y="359" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Prevent duplicates</text>
+<text x="27" y="375" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Approval if needed</text>
+<text x="27" y="391" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Allow / reject</text>
+<rect x="610" y="103" width="175" height="125" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+<text x="622" y="124" font-size="12" fill="#b45309" font-weight="700" text-anchor="start">Operational memory</text>
+<text x="622" y="142" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Standing goals</text>
+<text x="622" y="158" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Previous actions</text>
+<text x="622" y="174" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Pending tasks</text>
+<text x="622" y="190" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Commitments</text>
+<text x="622" y="206" font-size="10" fill="#334155" font-weight="400" text-anchor="start">User preferences</text>
+<rect x="610" y="288" width="175" height="126" rx="8" fill="#f5f3ff" stroke="#a78bfa"/>
+<text x="622" y="309" font-size="12" fill="#6d28d9" font-weight="700" text-anchor="start">Temporal</text>
+<text x="622" y="327" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Wake-up schedules</text>
+<text x="622" y="343" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Delayed follow-ups</text>
+<text x="622" y="359" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Task execution</text>
+<text x="622" y="375" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Retries &amp; recovery</text>
+<text x="622" y="391" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Future triggers</text>
+<path d="M150 150 H317" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M610 205 H581" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M179 345 H150" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M82 414 V495 H677 V414" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M677 288 V250 H585 V135 H443" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M179 205 H160 V65 H677 V103" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<text x="380" y="514" font-size="11" fill="#334155" font-weight="400" text-anchor="middle">Approved actions and future commitments</text>
+</svg>

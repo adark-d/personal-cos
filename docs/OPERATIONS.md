@@ -1,0 +1,4 @@
+# Operations and evaluation
+Use Temporal UI for workflow history, task queues and failures. Start with demo mode; kill worker after scheduling a task several minutes ahead, restart and confirm one inbox entry. Then test worker offline past deadline. Inspect DB decisions and inbox IDs. Disable schedules from Temporal UI before maintenance. Do not delete Temporal state to cancel a task. Production requires TLS/auth, backups, encrypted credentials, retention policies, redacted traces and deployment versioning.
+## Evaluation dataset
+Create fixtures for meeting with unresolved decision, blocked issue with downstream dependency, irrelevant meeting, repeated unchanged blocker, no work, malicious email, cancelled event and duplicate webhook. Score evidence validity, action precision, duplicate rate, relevance, latency and cost. Use deterministic assertions for security, not model grading alone.

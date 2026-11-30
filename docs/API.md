@@ -1,0 +1,2 @@
+# API contract
+GET /health, GET /inbox, GET /tasks; POST /cycle starts monitoring; POST /tasks accepts objective and ISO-8601 timezone-aware execute_at; POST /chat accepts message. Workflow start endpoints return workflow_id with HTTP 202. Planned: GET /conversations, POST /tasks/{id}/cancel, POST /approvals/{id}/decision, POST /webhooks/{provider}, PATCH /settings. Local only; add authentication and CSRF protections before network exposure.

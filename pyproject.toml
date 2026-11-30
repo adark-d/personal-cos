@@ -1,0 +1,45 @@
+[project]
+name = "personal-cos"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "opentelemetry-api>=1.25,<2",
+    "opentelemetry-sdk>=1.25,<2",
+    "agno",
+    "openai",
+    "temporalio",
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy[asyncio]",
+    "asyncpg",
+    "pydantic-settings",
+    "httpx",
+    "mcp",
+]
+[dependency-groups]
+dev = ["pytest", "pytest-asyncio", "ruff"]
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[tool.hatch.build.targets.wheel]
+packages = ["src/cos"]
+
+[project.scripts]
+setup = "cos.cli:setup"
+dev = "cos.cli:dev"
+stop = "cos.cli:stop"
+api = "cos.cli:api"
+worker = "cos.cli:worker"
+test = "cos.cli:test"
+smoke = "cos.cli:smoke"
+lint = "cos.cli:lint"
+format = "cos.cli:format_code"
+migrate = "cos.cli:migrate"
+health = "cos.cli:health"
+logs = "cos.cli:logs"
+schedules = "cos.cli:schedules"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "strict"
+asyncio_default_fixture_loop_scope = "function"

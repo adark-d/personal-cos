@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="530" viewBox="0 0 800 530" font-family="Arial, sans-serif"><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7" fill="#64748b"/></marker></defs><rect width="800" height="530" rx="12" fill="#f8fafc"/>
+<text x="24" y="30" font-size="21" fill="#0f172a" font-weight="700" text-anchor="start">Integration &amp; trust boundaries</text>
+<text x="24" y="49" font-size="11" fill="#64748b" font-weight="400" text-anchor="start">CONTROLLED TOOL EXECUTION / 04</text>
+<rect x="18" y="70" width="168" height="396" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="6 4"/>
+<text x="32" y="90" font-size="10" fill="#475569" font-weight="700" text-anchor="start">EXTERNAL SYSTEMS</text>
+<rect x="30" y="108" width="144" height="66" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+<text x="42" y="129" font-size="12" fill="#475569" font-weight="700" text-anchor="start">Google Calendar</text>
+<text x="42" y="147" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Events &amp; meetings</text>
+<rect x="30" y="190" width="144" height="66" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+<text x="42" y="211" font-size="12" fill="#475569" font-weight="700" text-anchor="start">Gmail / Outlook</text>
+<text x="42" y="229" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Email &amp; threads</text>
+<rect x="30" y="272" width="144" height="66" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+<text x="42" y="293" font-size="12" fill="#475569" font-weight="700" text-anchor="start">GitHub / Jira</text>
+<text x="42" y="311" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Issues &amp; changes</text>
+<rect x="30" y="354" width="144" height="66" rx="8" fill="#ffffff" stroke="#94a3b8"/>
+<text x="42" y="375" font-size="12" fill="#475569" font-weight="700" text-anchor="start">Teams / Zoom</text>
+<text x="42" y="393" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Communication</text>
+<rect x="210" y="70" width="572" height="396" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="6 4"/>
+<text x="224" y="90" font-size="10" fill="#475569" font-weight="700" text-anchor="start">TRUSTED APPLICATION BOUNDARY</text>
+<rect x="226" y="108" width="168" height="148" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="238" y="129" font-size="12" fill="#1d4ed8" font-weight="700" text-anchor="start">Read gateway</text>
+<text x="238" y="147" font-size="10" fill="#334155" font-weight="400" text-anchor="start">MCP client / REST</text>
+<text x="238" y="163" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Scoped credentials</text>
+<text x="238" y="179" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Schema validation</text>
+<text x="238" y="195" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Normalise responses</text>
+<text x="238" y="211" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Treat content as data</text>
+<rect x="420" y="108" width="346" height="148" rx="8" fill="#f0fdfa" stroke="#5eead4"/>
+<text x="434" y="128" font-size="10" fill="#0f766e" font-weight="700" text-anchor="start">Agent reasoning boundary</text>
+<rect x="435" y="145" width="148" height="66" rx="8" fill="#ffffff" stroke="#5eead4"/>
+<text x="447" y="166" font-size="12" fill="#0f766e" font-weight="700" text-anchor="start">Agno + LLM</text>
+<text x="447" y="184" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Interpret and propose</text>
+<rect x="600" y="145" width="150" height="66" rx="8" fill="#ffffff" stroke="#5eead4"/>
+<text x="612" y="166" font-size="12" fill="#0f766e" font-weight="700" text-anchor="start">Action proposal</text>
+<text x="612" y="184" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Structured payload</text>
+<text x="593" y="238" font-size="10" fill="#334155" font-weight="400" text-anchor="middle">No unrestricted access to write credentials</text>
+<rect x="420" y="286" width="346" height="160" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+<text x="434" y="306" font-size="10" fill="#be123c" font-weight="700" text-anchor="start">Authorisation &amp; action control</text>
+<rect x="435" y="322" width="150" height="60" rx="8" fill="#ffffff" stroke="#fda4af"/>
+<text x="447" y="343" font-size="12" fill="#be123c" font-weight="700" text-anchor="start">Permission check</text>
+<text x="447" y="361" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Evidence validation</text>
+<rect x="600" y="322" width="150" height="60" rx="8" fill="#ffffff" stroke="#fda4af"/>
+<text x="612" y="343" font-size="12" fill="#be123c" font-weight="700" text-anchor="start">Rate &amp; cost limits</text>
+<text x="612" y="361" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Idempotency check</text>
+<rect x="435" y="390" width="315" height="39" rx="8" fill="#ffffff" stroke="#fda4af"/>
+<text x="447" y="411" font-size="12" fill="#be123c" font-weight="700" text-anchor="start">Allow · Request approval · Reject</text>
+<rect x="226" y="286" width="168" height="160" rx="8" fill="#f5f3ff" stroke="#a78bfa"/>
+<text x="238" y="307" font-size="12" fill="#6d28d9" font-weight="700" text-anchor="start">Action executor</text>
+<text x="238" y="325" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Approved actions only</text>
+<text x="238" y="341" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Write-scoped credentials</text>
+<text x="238" y="357" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Temporal activities</text>
+<text x="238" y="373" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Retries &amp; recovery</text>
+<text x="238" y="389" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Record action result</text>
+<path d="M186 180 H226" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M394 180 H420" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M583 178 H600" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M675 256 V286" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M420 410 H394" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M226 370 H186" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="210" y="483" width="572" height="32" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+<text x="222" y="504" font-size="12" fill="#b45309" font-weight="700" text-anchor="start">Audit trail · Action history · Approval records · Secure secrets</text>
+<path d="M310 446 V483" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M593 446 V483" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+</svg>

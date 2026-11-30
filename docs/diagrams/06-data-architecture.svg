@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" font-family="Arial, sans-serif"><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7" fill="#64748b"/></marker></defs><rect width="800" height="430" rx="12" fill="#f8fafc"/>
+<text x="24" y="30" font-size="21" fill="#0f172a" font-weight="700" text-anchor="start">Operational data architecture</text>
+<text x="24" y="49" font-size="11" fill="#64748b" font-weight="400" text-anchor="start">LOGICAL ENTITIES · TARGET / 06</text>
+<rect x="18" y="70" width="764" height="330" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-dasharray="6 4"/>
+<text x="32" y="90" font-size="10" fill="#b45309" font-weight="700" text-anchor="start">APPLICATION POSTGRESQL · LOGICAL MODEL</text>
+<rect x="40" y="110" width="200" height="95" rx="8" fill="#ffffff" stroke="#fcd34d"/>
+<text x="52" y="131" font-size="12" fill="#b45309" font-weight="700" text-anchor="start">Goals</text>
+<text x="52" y="149" font-size="10" fill="#334155" font-weight="400" text-anchor="start">id · objective</text>
+<text x="52" y="165" font-size="10" fill="#334155" font-weight="400" text-anchor="start">priority · status</text>
+<rect x="300" y="110" width="200" height="95" rx="8" fill="#ffffff" stroke="#fcd34d"/>
+<text x="312" y="131" font-size="12" fill="#b45309" font-weight="700" text-anchor="start">Tasks</text>
+<text x="312" y="149" font-size="10" fill="#334155" font-weight="400" text-anchor="start">id · objective · due_at</text>
+<text x="312" y="165" font-size="10" fill="#334155" font-weight="400" text-anchor="start">status · workflow_id</text>
+<rect x="560" y="110" width="200" height="95" rx="8" fill="#ffffff" stroke="#fcd34d"/>
+<text x="572" y="131" font-size="12" fill="#b45309" font-weight="700" text-anchor="start">Actions</text>
+<text x="572" y="149" font-size="10" fill="#334155" font-weight="400" text-anchor="start">id · task_id</text>
+<text x="572" y="165" font-size="10" fill="#334155" font-weight="400" text-anchor="start">payload hash · outcome</text>
+<rect x="40" y="265" width="200" height="95" rx="8" fill="#ffffff" stroke="#fcd34d"/>
+<text x="52" y="286" font-size="12" fill="#b45309" font-weight="700" text-anchor="start">Observations</text>
+<text x="52" y="304" font-size="10" fill="#334155" font-weight="400" text-anchor="start">id · source reference</text>
+<text x="52" y="320" font-size="10" fill="#334155" font-weight="400" text-anchor="start">timestamp · evidence</text>
+<rect x="300" y="265" width="200" height="95" rx="8" fill="#ffffff" stroke="#fcd34d"/>
+<text x="312" y="286" font-size="12" fill="#b45309" font-weight="700" text-anchor="start">Commitments</text>
+<text x="312" y="304" font-size="10" fill="#334155" font-weight="400" text-anchor="start">id · task_id</text>
+<text x="312" y="320" font-size="10" fill="#334155" font-weight="400" text-anchor="start">due_at · status</text>
+<rect x="560" y="265" width="200" height="95" rx="8" fill="#ffffff" stroke="#fcd34d"/>
+<text x="572" y="286" font-size="12" fill="#b45309" font-weight="700" text-anchor="start">Approvals</text>
+<text x="572" y="304" font-size="10" fill="#334155" font-weight="400" text-anchor="start">id · action_id</text>
+<text x="572" y="320" font-size="10" fill="#334155" font-weight="400" text-anchor="start">decision · expiry</text>
+<path d="M240 155 H300" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M500 155 H560" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M400 205 V265" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M660 205 V265" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M240 310 H300" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<text x="400" y="390" font-size="10" fill="#334155" font-weight="400" text-anchor="middle">Dashed links indicate proposed logical relationships, not implemented foreign keys.</text>
+</svg>

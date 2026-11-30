@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="655" viewBox="0 0 800 655" font-family="Arial, sans-serif"><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0 L7 3.5 L0 7" fill="#64748b"/></marker></defs><rect width="800" height="655" rx="12" fill="#f8fafc"/>
+<text x="24" y="30" font-size="21" fill="#0f172a" font-weight="700" text-anchor="start">Personal COS</text>
+<text x="24" y="49" font-size="11" fill="#64748b" font-weight="400" text-anchor="start">SYSTEM ARCHITECTURE / 01</text>
+<rect x="18" y="65" width="764" height="68" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="32" y="85" font-size="10" fill="#1d4ed8" font-weight="700" text-anchor="start">INTERACTION &amp; TRIGGER LAYER</text>
+<rect x="32" y="90" width="170" height="34" rx="5" fill="white" stroke="#93c5fd"/>
+<text x="42" y="104" font-size="11" fill="#1e3a8a" font-weight="700" text-anchor="start">▣  Web application</text>
+<text x="42" y="117" font-size="9" fill="#334155" font-weight="400" text-anchor="start">Chat · Dashboard</text>
+<rect x="220" y="90" width="170" height="34" rx="5" fill="white" stroke="#93c5fd"/>
+<text x="230" y="104" font-size="11" fill="#1e3a8a" font-weight="700" text-anchor="start">▤  Messaging</text>
+<text x="230" y="117" font-size="9" fill="#334155" font-weight="400" text-anchor="start">Teams · Telegram</text>
+<rect x="408" y="90" width="170" height="34" rx="5" fill="white" stroke="#93c5fd"/>
+<text x="418" y="104" font-size="11" fill="#1e3a8a" font-weight="700" text-anchor="start">ϟ  Event ingestion</text>
+<text x="418" y="117" font-size="9" fill="#334155" font-weight="400" text-anchor="start">Webhooks · Events</text>
+<rect x="596" y="90" width="170" height="34" rx="5" fill="white" stroke="#93c5fd"/>
+<text x="606" y="104" font-size="11" fill="#1e3a8a" font-weight="700" text-anchor="start">◷  Scheduled triggers</text>
+<text x="606" y="117" font-size="9" fill="#334155" font-weight="400" text-anchor="start">Recurring checks</text>
+<rect x="18" y="150" width="764" height="405" rx="8" fill="white" stroke="#94a3b8" stroke-dasharray="6 4"/>
+<text x="32" y="168" font-size="10" fill="#64748b" font-weight="700" text-anchor="start">PERSONAL COS · APPLICATION BOUNDARY</text>
+<rect x="32" y="184" width="166" height="130" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="44" y="205" font-size="12" fill="#1d4ed8" font-weight="700" text-anchor="start">FastAPI gateway</text>
+<text x="44" y="223" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Chat &amp; streaming</text>
+<text x="44" y="239" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Task management</text>
+<text x="44" y="255" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Events &amp; approvals</text>
+<text x="44" y="271" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Authentication</text>
+<rect x="224" y="184" width="326" height="130" rx="8" fill="#f5f3ff" stroke="#a78bfa"/>
+<text x="238" y="204" font-size="10" fill="#6d28d9" font-weight="700" text-anchor="start">Temporal server</text>
+<rect x="239" y="217" width="94" height="31" rx="5" fill="white" stroke="#ddd6fe"/>
+<text x="286" y="236" font-size="10" fill="#5b21b6" font-weight="400" text-anchor="middle">Schedules</text>
+<rect x="340" y="217" width="94" height="31" rx="5" fill="white" stroke="#ddd6fe"/>
+<text x="387" y="236" font-size="10" fill="#5b21b6" font-weight="400" text-anchor="middle">Task queues</text>
+<rect x="441" y="217" width="94" height="31" rx="5" fill="white" stroke="#ddd6fe"/>
+<text x="488" y="236" font-size="10" fill="#5b21b6" font-weight="400" text-anchor="middle">Durable timers</text>
+<rect x="239" y="256" width="94" height="31" rx="5" fill="white" stroke="#ddd6fe"/>
+<text x="286" y="275" font-size="10" fill="#5b21b6" font-weight="400" text-anchor="middle">Retries</text>
+<rect x="340" y="256" width="94" height="31" rx="5" fill="white" stroke="#ddd6fe"/>
+<text x="387" y="275" font-size="10" fill="#5b21b6" font-weight="400" text-anchor="middle">Event history</text>
+<rect x="441" y="256" width="94" height="31" rx="5" fill="white" stroke="#ddd6fe"/>
+<text x="488" y="275" font-size="10" fill="#5b21b6" font-weight="400" text-anchor="middle">Workflow state</text>
+<rect x="32" y="342" width="518" height="198" rx="8" fill="#f0fdfa" stroke="#5eead4"/>
+<text x="46" y="362" font-size="10" fill="#0f766e" font-weight="700" text-anchor="start">PYTHON WORKER PROCESS</text>
+<rect x="46" y="376" width="318" height="150" rx="8" fill="#ffffff" stroke="#5eead4"/>
+<text x="58" y="397" font-size="12" fill="#0f766e" font-weight="700" text-anchor="start">Agno Chief of Staff</text>
+<rect x="60" y="410" width="136" height="30" rx="5" fill="#ccfbf1" stroke="#ccfbf1"/>
+<text x="128" y="429" font-size="11" fill="#115e59" font-weight="400" text-anchor="middle">Observe</text>
+<rect x="205" y="410" width="136" height="30" rx="5" fill="#ccfbf1" stroke="#ccfbf1"/>
+<text x="273" y="429" font-size="11" fill="#115e59" font-weight="400" text-anchor="middle">Reason &amp; plan</text>
+<rect x="60" y="449" width="136" height="30" rx="5" fill="#ccfbf1" stroke="#ccfbf1"/>
+<text x="128" y="468" font-size="11" fill="#115e59" font-weight="400" text-anchor="middle">Prioritise</text>
+<rect x="205" y="449" width="136" height="30" rx="5" fill="#ccfbf1" stroke="#ccfbf1"/>
+<text x="273" y="468" font-size="11" fill="#115e59" font-weight="400" text-anchor="middle">Execute &amp; reflect</text>
+<text x="60" y="512" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Goals · Context · Structured decisions</text>
+<rect x="378" y="376" width="158" height="70" rx="8" fill="#fff1f2" stroke="#fda4af"/>
+<text x="390" y="397" font-size="12" fill="#be123c" font-weight="700" text-anchor="start">Policy engine</text>
+<text x="390" y="415" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Permissions · Approval</text>
+<text x="390" y="431" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Budgets · Deduplication</text>
+<rect x="378" y="458" width="158" height="68" rx="8" fill="#ffffff" stroke="#5eead4"/>
+<text x="390" y="479" font-size="12" fill="#0f766e" font-weight="700" text-anchor="start">Tool registry</text>
+<text x="390" y="497" font-size="10" fill="#334155" font-weight="400" text-anchor="start">MCP · REST adapters</text>
+<text x="390" y="513" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Internal task tools</text>
+<rect x="576" y="184" width="192" height="356" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+<text x="590" y="204" font-size="10" fill="#b45309" font-weight="700" text-anchor="start">PERSISTENCE LAYER</text>
+<path d="M627 239 V271 Q672 294 717 271 V239" fill="#fef3c7" stroke="#d97706"/><ellipse cx="672" cy="239" rx="45" ry="12" fill="#fde68a" stroke="#d97706"/>
+<text x="672" y="306" font-size="14" fill="#92400e" font-weight="700" text-anchor="middle">PostgreSQL</text>
+<rect x="590" y="318" width="164" height="26" rx="4" fill="white" stroke="#fde68a"/>
+<text x="672" y="335" font-size="10" fill="#78350f" font-weight="400" text-anchor="middle">Operational state</text>
+<rect x="590" y="351" width="164" height="26" rx="4" fill="white" stroke="#fde68a"/>
+<text x="672" y="368" font-size="10" fill="#78350f" font-weight="400" text-anchor="middle">Tasks &amp; commitments</text>
+<rect x="590" y="384" width="164" height="26" rx="4" fill="white" stroke="#fde68a"/>
+<text x="672" y="401" font-size="10" fill="#78350f" font-weight="400" text-anchor="middle">Conversation history</text>
+<rect x="590" y="417" width="164" height="26" rx="4" fill="white" stroke="#fde68a"/>
+<text x="672" y="434" font-size="10" fill="#78350f" font-weight="400" text-anchor="middle">Risks &amp; observations</text>
+<rect x="590" y="450" width="164" height="26" rx="4" fill="white" stroke="#fde68a"/>
+<text x="672" y="467" font-size="10" fill="#78350f" font-weight="400" text-anchor="middle">Action audit</text>
+<rect x="590" y="483" width="164" height="26" rx="4" fill="white" stroke="#fde68a"/>
+<text x="672" y="500" font-size="10" fill="#78350f" font-weight="400" text-anchor="middle">Temporal persistence</text>
+<path d="M117 124 V184" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M305 124 V141 H150 V184" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M493 124 V141 H176 V184" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M198 248 H224" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M387 314 V342" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M550 248 H576" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M364 414 H378" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M457 446 V458" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M457 526 V573 H400 V585" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)"/>
+<path d="M681 124 V141 H440 V184" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M550 434 H576" fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="18" y="585" width="764" height="54" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="32" y="605" font-size="10" fill="#475569" font-weight="700" text-anchor="start">EXTERNAL SYSTEMS · MCP / REST</text>
+<rect x="32" y="607" width="112" height="24" rx="4" fill="white" stroke="#cbd5e1"/>
+<text x="88" y="623" font-size="11" fill="#334155" font-weight="400" text-anchor="middle">Calendar</text>
+<rect x="156" y="607" width="112" height="24" rx="4" fill="white" stroke="#cbd5e1"/>
+<text x="212" y="623" font-size="11" fill="#334155" font-weight="400" text-anchor="middle">Email</text>
+<rect x="280" y="607" width="112" height="24" rx="4" fill="white" stroke="#cbd5e1"/>
+<text x="336" y="623" font-size="11" fill="#334155" font-weight="400" text-anchor="middle">GitHub</text>
+<rect x="404" y="607" width="112" height="24" rx="4" fill="white" stroke="#cbd5e1"/>
+<text x="460" y="623" font-size="11" fill="#334155" font-weight="400" text-anchor="middle">Jira</text>
+<rect x="528" y="607" width="112" height="24" rx="4" fill="white" stroke="#cbd5e1"/>
+<text x="584" y="623" font-size="11" fill="#334155" font-weight="400" text-anchor="middle">Teams</text>
+<rect x="652" y="607" width="112" height="24" rx="4" fill="white" stroke="#cbd5e1"/>
+<text x="708" y="623" font-size="11" fill="#334155" font-weight="400" text-anchor="middle">Zoom</text>
+<text x="40" y="568" font-size="10" fill="#334155" font-weight="400" text-anchor="start">Cross-cutting: Observability · Evaluation · Audit · Security</text>
+</svg>
