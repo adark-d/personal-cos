@@ -5,6 +5,7 @@ from temporalio.client import (
     Client,
     Schedule,
     ScheduleActionStartWorkflow,
+    ScheduleAlreadyRunningError,
     ScheduleCalendarSpec,
     ScheduleIntervalSpec,
     ScheduleRange,
@@ -34,15 +35,25 @@ async def main():
         ),
     }
     for name, spec in specs.items():
-        await c.create_schedule(
-            "cos-" + name,
-            Schedule(
-                action=ScheduleActionStartWorkflow(
-                    "CycleWorkflow", name, id="cos-" + name, task_queue=QUEUE
+        schedule_id = f"cos-{name}"
+
+        try:
+            await c.create_schedule(
+                schedule_id,
+                Schedule(
+                    action=ScheduleActionStartWorkflow(
+                        "CycleWorkflow",
+                        name,
+                        id=schedule_id,
+                        task_queue=QUEUE,
+                    ),
+                    spec=spec,
                 ),
-                spec=spec,
-            ),
-        )
+            )
+            print(f"Created: {schedule_id}")
+
+        except ScheduleAlreadyRunningError:
+            print(f"Already exists: {schedule_id}")
 
 
 if __name__ == "__main__":
